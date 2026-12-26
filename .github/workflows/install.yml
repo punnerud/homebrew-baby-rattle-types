@@ -27,5 +27,5 @@ jobs:
         run: |
           brew tap local/test "$GITHUB_WORKSPACE"
           brew trust --tap local/test || true
-          brew install local/test/rattle-types
-          brew test local/test/rattle-types
+          brew install local/test/baby-rattle-types
+          brew test local/test/baby-rattle-types
