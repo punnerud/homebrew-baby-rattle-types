@@ -1,12 +1,12 @@
-class RattleTypes < Formula
+class BabyRattleTypes < Formula
   desc "One type system for 29 languages: say in a comment what a number may be"
-  homepage "https://github.com/punnerud/rattle-types"
-  url "https://github.com/punnerud/rattle-types/archive/5160c7bd7f8407a4f9e2b829d6fd1a19d0899bb0.tar.gz"
+  homepage "https://github.com/punnerud/baby-rattle-types"
+  url "https://github.com/punnerud/baby-rattle-types/archive/0d128d832b408d4e48664b61d0c56bd008750ffc.tar.gz"
   version "0.3.0"
-  sha256 "3d7c19e0ef7fbe1d8844d622d196e6bcd9bb3088250f82014b27e362c1c8f610"
-  revision 26
+  sha256 "4024a26bce4327695e29f9b899c8f5178055b49074eb67d4707f451da2780b85"
+  revision 27
   license "Apache-2.0"
-  head "https://github.com/punnerud/rattle-types.git", branch: "main"
+  head "https://github.com/punnerud/baby-rattle-types.git", branch: "main"
 
   depends_on "python@3.13"
 
@@ -16,14 +16,14 @@ class RattleTypes < Formula
   def install
     system Formula["python@3.13"].opt_bin/"python3.13", "-m", "venv", libexec
     system libexec/"bin/python", "-m", "pip", "install", "--quiet", "--disable-pip-version-check", buildpath
-    bin.install_symlink libexec/"bin/rattle-types"
+    bin.install_symlink libexec/"bin/baby", libexec/"bin/baby-rattle-types", libexec/"bin/rattle-types"
   end
 
   test do
     (testpath/"rattle.types").write "type Seats = 1 <= self <= 500\n"
     (testpath/"a.py").write "# rattle: (total: int, seats: Seats) -> int\ndef each(total, seats):\n    return total // seats\n"
-    assert_match "ok", shell_output("#{bin}/rattle-types #{testpath}")
+    assert_match "ok", shell_output("#{bin}/baby #{testpath}")
     (testpath/"b.py").write "# rattle: (total: int, seats: int) -> int\ndef part(total, seats):\n    return total // seats\n"
-    assert_match "divisor may be 0", shell_output("#{bin}/rattle-types #{testpath}/b.py", 1)
+    assert_match "divisor may be 0", shell_output("#{bin}/baby #{testpath}/b.py", 1)
   end
 end

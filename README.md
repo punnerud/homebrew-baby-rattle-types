@@ -1,7 +1,7 @@
-# Homebrew for rattle-types
+# Homebrew for baby-rattle-types
 
 ```sh
-brew install punnerud/rattle-types/rattle-types     # Mac and Linux
+brew install punnerud/baby-rattle-types/baby-rattle-types     # Mac and Linux
 ```
 
-[rattle-types](https://github.com/punnerud/rattle-types) is one type system for many languages. Apache 2.0.
+[baby-rattle-types](https://github.com/punnerud/baby-rattle-types) is one type system for many languages. Apache 2.0.
