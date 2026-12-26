@@ -1,10 +1,10 @@
 class RattleTypes < Formula
   desc "One type system for 29 languages: say in a comment what a number may be"
   homepage "https://github.com/punnerud/rattle-types"
-  url "https://github.com/punnerud/rattle-types/archive/ecf614bd12488aa904f4d2fc5eb44916aadea6a6.tar.gz"
+  url "https://github.com/punnerud/rattle-types/archive/5160c7bd7f8407a4f9e2b829d6fd1a19d0899bb0.tar.gz"
   version "0.3.0"
-  sha256 "715b05ede15f8060700bbe5f151731b09125e5f307125a9ede6e554105a075f5"
-  revision 25
+  sha256 "3d7c19e0ef7fbe1d8844d622d196e6bcd9bb3088250f82014b27e362c1c8f610"
+  revision 26
   license "Apache-2.0"
   head "https://github.com/punnerud/rattle-types.git", branch: "main"
 
