@@ -1,10 +1,10 @@
 class BabyRattleTypes < Formula
   desc "One type system for 29 languages: say in a comment what a number may be"
   homepage "https://github.com/punnerud/baby-rattle-types"
-  url "https://github.com/punnerud/baby-rattle-types/archive/bac7aac594ecc5b4b9c919a3fb96e352f5fd426f.tar.gz"
+  url "https://github.com/punnerud/baby-rattle-types/archive/4f7bb8fad66bca7450d422190eb7df5677ad0d0c.tar.gz"
   version "0.3.0"
-  sha256 "1fb2b60c0627bbb5fce70485805cec05db387232d3e44184669c77f4e4c2a8a4"
-  revision 30
+  sha256 "e77c11c245f881d620704e1f87df4c758ba19113358304dbdbc2734c429cf86e"
+  revision 31
   license "Apache-2.0"
   head "https://github.com/punnerud/baby-rattle-types.git", branch: "main"
 
